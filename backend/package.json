@@ -15,7 +15,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@chroma-core/default-embed": "^0.1.9",
     "@google/generative-ai": "^0.18.0",
     "axios": "^1.7.9",
     "bcrypt": "^6.0.0",

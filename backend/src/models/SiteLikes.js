@@ -10,7 +10,7 @@ const LikeSchema = new mongoose.Schema({
     },
     totalLikes: {
         type: Number,
-        default: 0
+        default: 100
     }
 }, { timestamps: true });
 
